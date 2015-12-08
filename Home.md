@@ -1,8 +1,8 @@
-# ASL Student Templates
+# Student Templates
 
-This repository is here to orient the students who conduct a project (Studies on Mechatronics, Bachelor-, Semester-, and Master Theses) at the Autonomous Systems Lab (ASL) at ETH Zurich. It contains general information, guidelines, templates and helpful links.
+This repository is here to orient the students who conduct a project (Studies on Mechatronics, Bachelor-, Semester-, and Master Theses) at the Robotic Systems Lab (RSL) at ETH Zurich. It contains general information, guidelines, templates and helpful links.
 
-**You can download all files and templates as a ZIP-file [here](https://github.com/ethz-asl/asl-student-templates/archive/master.zip).**
+**You can download all files and templates as a ZIP-file [here](https://bitbucket.com/ethz-lr/student-templates/archive/master.zip).**
 
 This page contains the general information and overview of a student projects. Information to specific topics are given on the following pages:
 
@@ -37,11 +37,20 @@ For the organization of your references, we recommend to use [Mendeley](http://w
 
 ## Presentation
 
-An informal _intermediate presentation_ (about 10 minutes presentation/discussion, no intermediate presentation for Studies on Mechatronics) about your work will take place around mid-term. The goal of the presentation is to give a brief summary of the work done, to propose a plan for the continuation of the project, and to discuss about the main directions of the project.
+During your BA, SA or MA project, you will have two presentations of different format.
 
+### Intermediate presentation
+An informal _intermediate presentation_ about your work will take place around mid-term. The goal of the presentation is to give a brief summary of the work done, to propose a plan for the continuation of the project, and to discuss about the main directions of the project.
+
+This duration of presentation is strictly limited to 4 minutes (we will interrupt), consist of 4 slides (problem description, method, results, problem/next steps) and will be followed by a 10 min discussion. 
+
+Make sure with your supervisor that you fix the date early enough
+
+
+### Final presentation
 The _final presentation_ will take place at the end of the project. A test run is presented to and discussed with the supervisors 2–5 days before the public final presentation.
 
-Exact dates and times for the intermediate and final presentations will be arranged by the lab administration.
+Please arrange exact dates and times for the intermediate and final presentations with your supervisors and the lab administration.
 
 The duration of the final presentations are
 
@@ -66,7 +75,7 @@ Every student has to make himself/herself familiar with the [ETH Zurich rules re
 
 ## Evaluation
 
-You will be evaluated according to the ASL evaluation sheet. For Bachelor, Semester, and Master Theses, the grade consists of
+You will be evaluated according to the RSL evaluation sheet. For Bachelor, Semester, and Master Theses, the grade consists of
 
 - **40%** General (Commitment, Methodology, Autonomy, Theory etc.),
 - **20%** Implementation,
@@ -87,6 +96,6 @@ After you have revised your report based on the supervisors comments, please pre
 - Presentation as source file (e.g. PowerPoint) and as PDF,
 - All files (CAD, MATLAB, code etc.) used or created during the project.
 
-Please provide a copy of the CD/DVD to each supervisor and make sure to put the name of the project, your name and the semester on the label. The supervisor might also ask you to print and bind your report, but this is usually not necessary.
+Please provide a copy of the CD/DVD to each supervisor and make sure to put the name of the project, your name and the semester on the label. There is need to print and bind your report.
 
 Finally, you have to hand in the CD/DVD together with the printed title page and the _signed_ Declaration of Originality to the secretary.
