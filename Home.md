@@ -4,19 +4,16 @@ This repository is here to orient the students who conduct a project (Studies on
 
 **You can download all files and templates as a ZIP-file [here](https://bitbucket.org/ethz-asl-lr/rsl-student-templates/get/master.zip).**
 
-This page contains the general information and overview of a student projects. Information to specific topics are given on the following pages:
-
-
-* **Organization**
-* [**Report**](Report)
-* [**LaTeX**](LaTeX)
-* [**Git**](Git)
-* [**Programming**](Programming)
+This page contains the general information and overview of a student projects.
 
 ## Organisation
 
 Bachelor and Semester projects last 14 weeks starting at the first day of the semester and end at the end of the semester. Master projects last 6 months and the starting date is agreed on with the supervisor.
 
+### Before the thesis
+Make sure to enroll for the thesis in [mystudies]{http://www.mystudies.ethz.ch}. To do so, you need to upload a thesis description. Please use the provided [template]{https://bitbucket.org/ethz-asl-lr/rsl-student-templates/src/c886694a5f9d4674c10b3c2eb3a04dc4e1061533/RSL%20Student%20Project%20Description%20Template.docx?at=master}, outline in your words the goal of the thesis and send it to your supervisor for approval.
+
+### During the thesis 
 Please provide your supervisor a work schedule **within two weeks** after the start of the project.
 
 You will agree with your supervisor on a weekly meeting. The meeting is meant to answer your questions and to check your progress. It is helpful for you to prepare these meetings with the coordination sheet provided in this repository in ``Coordination report/``.
@@ -44,7 +41,7 @@ During your BA, SA or MA project, you will have two presentations of different f
 ### Intermediate presentation
 An informal _intermediate presentation_ about your work will take place around mid-term. The goal of the presentation is to give a brief summary of the work done, to propose a plan for the continuation of the project, and to discuss about the main directions of the project.
 
-This duration of presentation is strictly limited to 4 minutes (we will interrupt), consist of 4 slides (problem description, method, results, problem/next steps) and will be followed by a 10 min discussion. 
+This duration of presentation is strictly limited to 4 minutes (we will interrupt), consist of at least the following content (problem description, method, results, problem/next steps) and will be followed by a 10 min discussion. 
 
 Make sure with your supervisor that you fix the date early enough
 
