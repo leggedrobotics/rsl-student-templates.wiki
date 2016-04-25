@@ -72,6 +72,10 @@ We recommend to use the LaTeX template as it is provided in this repository in `
 
 Every student has to make himself/herself familiar with the [ETH Zurich rules regarding plagiarism](https://www.ethz.ch/students/en/studies/performance-assessments/plagiarism.html).
 
+## Intellectual Property Agreement
+
+Every student has to make himself/herself familiar with the Intellectual Property conditions for a thesis conducted at RSL. The IP Agreement can be found in the report together with the Declaration of Originality.
+
 ## Evaluation
 
 You will be evaluated according to the RSL evaluation sheet. For Bachelor, Semester, and Master Theses, the grade consists of
@@ -97,4 +101,4 @@ After you have revised your report based on the supervisors comments, please pre
 
 Please provide a copy of the CD/DVD to each supervisor and make sure to put the name of the project, your name and the semester on the label. There is need to print and bind your report.
 
-Finally, you have to hand in the CD/DVD together with the printed title page and the _signed_ Declaration of Originality to the secretary.
+Finally, you have to hand in the CD/DVD together with the printed title page and the _signed_ Declaration of Originality and IP Agreement to the secretary.
