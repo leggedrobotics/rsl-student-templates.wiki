@@ -74,7 +74,7 @@ Every student has to make himself/herself familiar with the [ETH Zurich rules re
 
 ## Intellectual Property Agreement
 
-Every student has to make himself/herself familiar with the Intellectual Property conditions for a thesis conducted at RSL. The IP Agreement can be found in the report together with the Declaration of Originality.
+Every student has to make himself/herself familiar with the Intellectual Property conditions for a thesis conducted at RSL. The IP Agreement can be found in the report together with the Declaration of Originality. This shall provide the right legal basis in order that ETH can use the generated results and that the student can profit similar to a collaborator.
 
 ## Evaluation
 
