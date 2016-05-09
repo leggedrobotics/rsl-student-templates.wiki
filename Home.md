@@ -38,7 +38,9 @@ For the organization of your references, we recommend to use [Mendeley](http://w
 
 During your BA, SA or MA project, you will have two presentations of different format.
 
-**Presentations are scheduled in [this calendar](https://calendar.google.com/calendar/embed?src=tjpsl3jb9ade8ca8f7mdjnf3sc%40group.calendar.google.com&ctz=Europe/Zurich).**
+**Presentations are scheduled in [this calendar](https://calendar.google.com/calendar/embed?src=tjpsl3jb9ade8ca8f7mdjnf3sc%40group.calendar.google.com&ctz=Europe/Zurich&mode=agenda).**
+
+<iframe src="http://www.atlassian.com/" noborder="0" width="830" height="800" scrolling="yes" seamless></iframe>
 
 ### Intermediate presentation
 An informal _intermediate presentation_ about your work will take place around mid-term. The goal of the presentation is to give a brief summary of the work done, to propose a plan for the continuation of the project, and to discuss about the main directions of the project.
