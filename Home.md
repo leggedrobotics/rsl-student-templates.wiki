@@ -38,12 +38,14 @@ For the organization of your references, we recommend to use [Mendeley](http://w
 
 During your BA, SA or MA project, you will have two presentations of different format.
 
+**Presentations are scheduled in [this calendar](https://calendar.google.com/calendar/embed?src=tjpsl3jb9ade8ca8f7mdjnf3sc%40group.calendar.google.com&ctz=Europe/Zurich).**
+
 ### Intermediate presentation
 An informal _intermediate presentation_ about your work will take place around mid-term. The goal of the presentation is to give a brief summary of the work done, to propose a plan for the continuation of the project, and to discuss about the main directions of the project.
 
 This duration of presentation is strictly limited to 4 minutes (we will interrupt), consist of at least the following content (problem description, method, results, problem/next steps) and will be followed by a 10 min discussion. 
 
-Make sure with your supervisor that you fix the date early enough
+Make sure with your supervisor that you fix the date early enough.
 
 
 ### Final presentation
