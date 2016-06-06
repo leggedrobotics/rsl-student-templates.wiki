@@ -101,6 +101,6 @@ After you have revised your report based on the supervisors comments, please pre
 - Presentation as source file (e.g. PowerPoint) and as PDF,
 - All files (CAD, MATLAB, code etc.) used or created during the project.
 
-Please provide a copy of the CD/DVD to each supervisor and make sure to put the name of the project, your name and the semester on the label. There is need to print and bind your report.
+Please provide a copy of the CD/DVD to each supervisor and make sure to put the name of the project, your name and the semester on the label. There is no need to print and bind your report.
 
 Finally, you have to hand in the CD/DVD together with the printed title page and the _signed_ Declaration of Originality and IP Agreement to the secretary.
