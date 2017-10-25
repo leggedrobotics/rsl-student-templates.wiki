@@ -11,7 +11,7 @@ This page contains the general information and overview of a student projects.
 Bachelor and Semester projects last 14 weeks starting at the first day of the semester and end at the end of the semester. Master projects last 6 months and the starting date is agreed on with the supervisor.
 
 ### Before the thesis
-Make sure to enroll for the thesis in [mystudies](http://www.mystudies.ethz.ch). To do so, you need to upload a thesis description. Please use the provided [template](https://bitbucket.org/ethz-asl-lr/rsl-student-templates/src/c886694a5f9d4674c10b3c2eb3a04dc4e1061533/RSL%20Student%20Project%20Description%20Template.docx?at=master), outline in your words the goal of the thesis and send it to your supervisor for approval.
+Make sure to enroll for the thesis in [mystudies](http://www.mystudies.ethz.ch). To do so, you need to upload a thesis description. Your supervisor should provide you with a project description template. In this document, outline in your words the goal of the thesis and send it to your supervisor for approval.
 
 ### During the thesis 
 Please provide your supervisor a work schedule **within two weeks** after the start of the project.
@@ -62,7 +62,7 @@ The duration of the final presentations are
 
 The presentation is evaluated based on the final public presentation.
 
-For the slides, we recommend to use the template as it is provided in this repository  in ``Presentation/``. Further information on the ETH Zurich templates is given [here](https://www1.ethz.ch/hk/docs/corporate_design/buero).
+For the slides, we recommend to use the template as it is provided in this repository  in ``Presentation/``. Further information on the ETH Zurich templates is given [here](https://www.ethz.ch/services/en/service/communication/corporate-design/templates-for-creative-design/presentation.html).
 
 ## Report
 
