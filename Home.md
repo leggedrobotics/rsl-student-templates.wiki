@@ -47,7 +47,7 @@ This duration of presentation is strictly limited to 4 minutes (we will interrup
 
 Make sure with your supervisor that you fix the date early enough.
 
-1 day before the presentation, the student should send out a short description of his work to leggedrobotics@ethz.ch with the exact time and location of his presentation. This will allow all interested people to join.
+1 day before the presentation, the student should send out a short description of his work to [mailto:leggedrobotics@ethz.ch] with the exact time and location of his presentation. This will allow all interested people to join.
 
 ### Final presentation
 The _final presentation_ will take place at the end of the project. A test run is presented to and discussed with the supervisors 2–5 days before the public final presentation.
