@@ -65,6 +65,8 @@ The presentation is evaluated based on the final public presentation.
 
 For the slides, we recommend to use the template as it is provided in this repository  in ``Presentation/``. Further information on the ETH Zurich templates is given [here](https://www.ethz.ch/services/en/service/communication/corporate-design/templates-for-creative-design/presentation.html).
 
+1 day before the presentation, the student should send out a short description of his work to leggedrobotics@ethz.ch (subject: [RSL intermediate, "Thesis Title", "Student Name"]) with the exact time and location of his presentation.
+
 ## Report
 
 A report has to be handed in to the responsible supervisor. The report has to describe the full work performed during the entire project. A preliminary version has to be handed in **per e-mail or printed one week after the final presentation** or as determined with the supervisor. The preliminary version of the report is discussed with the supervisor. The report is evaluated based on the preliminary version with the requirement that the remarks are incorporated in the final report.
