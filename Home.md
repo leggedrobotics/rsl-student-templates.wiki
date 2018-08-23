@@ -65,7 +65,7 @@ The presentation is evaluated based on the final public presentation.
 
 For the slides, we recommend to use the template as it is provided in this repository  in ``Presentation/``. Further information on the ETH Zurich templates is given [here](https://www.ethz.ch/services/en/service/communication/corporate-design/templates-for-creative-design/presentation.html).
 
-1 day before the presentation, the student should send out a short description of his work to leggedrobotics@ethz.ch (subject: [RSL intermediate, "Thesis Title", "Student Name"]) with the exact time and location of his presentation.
+1 day before the presentation, the student should send out a short description of his work to leggedrobotics@ethz.ch (subject: [RSL Final, "Thesis Title", "Student Name"]) with the exact time and location of his presentation.
 
 ## Report
 
