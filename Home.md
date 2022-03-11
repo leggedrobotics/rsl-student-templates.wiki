@@ -39,6 +39,7 @@ For the organization of your references, we recommend to use [Mendeley](http://w
 During your BA, SA or MA project, you will have two presentations of different format.
 
 **Presentations are scheduled in [this calendar](https://calendar.google.com/calendar/embed?src=leggedrobotics.com_snqm6ppcje4cu2hp7j8hiutb5s%40group.calendar.google.com&ctz=Europe/Zurich&mode=agenda).**
+**Online streaming of all presentations is performed through this link: [this calendar](http://www.leggedrobotics.com/studentpresentation.html).**
 
 ### Intermediate presentation
 An informal _intermediate presentation_ about your work will take place around mid-term. The goal of the presentation is to give a brief summary of the work done, to propose a plan for the continuation of the project, and to discuss about the main directions of the project.
