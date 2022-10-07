@@ -75,6 +75,20 @@ A report has to be handed in to the responsible supervisor. The report has to de
 
 We recommend to use the LaTeX template as it is provided in this repository in ``Report/``. Information on the usage of LaTeX is given in ``Manuals/The Not So Short Introduction to LaTeX 2E.pdf``. Also, make sure to be familiar with the style guide described in ``Manuals/LaTeX Style Guide.pdf``.
 
+
+## Publication of student theses
+Students are encouraged to publish their thesis if the work is scientifically truly excellent and meets our high internal standards. The publication can be used 1:1 as part of the thesis report that must be handed in at RSL. However, before the student and direct supervisor take the decision to make a publication, it is mandatory to consult with the professor to clarify which path to take and what the financial contribution will be
+
+* A) journal publication: RSL will cover the publication fee if applicable. If the journal offers the possibility to present additionally at a conference, RSL will also cover the conference registration and cheapest flight, all other expenses (accommodation, food, local transport) is up to the student
+* B) top-tier conference publication (e.g. ICRA): RSL will cover the conference registration and cheapest flight, all other expenses (accommodation, food, local transport) is up to the student. If the conference offers online attendance, the student can decide to participate online.
+* C) second-tier conference (e.g. CLAWAR). RSL will cover the conference registration and the student is expected to present online, cover travel and accommodation, or let the paper present by a supervisor that may attends.
+* D) (this should never happen) if the supervisors do not encourage paper publication but the student has a strong wish to do so, the student can submit to a conference/journal. All costs will be covered by the student. If the supervisors still help with the paper or contributed to the work, they (together with the hosting professor) should be on the paper. If it was an independent work (e.g. external), no RSL members must be on the paper
+If you are hired by RLS by the time the conference happens, all costs will be covered by the lab.
+
+In case of equal contributions of the first author, the RSL-employee has priority to when it comes to presenting at the conference. If the student still wants to go, registration will be covered by the lab but the remaining costs are up to the student.
+
+**Publications of student works at external labs do not get financial contributions from RSL** even if they are co-supervised by ETH. If you make a publication, please first consult with the hosting professor about financial contribution.
+
 ## Plagiarism
 
 Every student has to make himself/herself familiar with the [ETH Zurich rules regarding plagiarism](https://www.ethz.ch/students/en/studies/performance-assessments/plagiarism.html).
