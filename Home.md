@@ -85,7 +85,7 @@ Students are encouraged to publish their thesis if the work is scientifically tr
 * D) (this should never happen) if the supervisors do not encourage paper publication but the student has a strong wish to do so, the student can submit to a conference/journal. All costs will be covered by the student. If the supervisors still help with the paper or contributed to the work, they (together with the hosting professor) should be on the paper. If it was an independent work (e.g. external), no RSL members must be on the paper
 If you are hired by RLS by the time the conference happens, all costs will be covered by the lab.
 
-In case of equal contributions of the first author, the RSL-employee has priority to when it comes to presenting at the conference. If the student still wants to go, registration will be covered by the lab but the remaining costs are up to the student.
+In case of equal contributions of the first author, the RSL-employee has priority to when it comes to presenting at the conference. If the student still wants to go, registration will be covered by the lab but the remaining costs are up to the student. In case of two first-author students, the students need to decide who is going for the conference.
 
 **Publications of student works at external labs do not get financial contributions from RSL** even if they are co-supervised by ETH. If you make a publication, please first consult with the hosting professor about financial contribution.
 
