@@ -112,6 +112,8 @@ For Studies on Mechatronics the grade consists of
 - **30%** Report,
 - **30%** Presentation.
 
+The template for the evaluation can be found [here](https://docs.google.com/spreadsheets/d/1g1QIJaCm82NeLVy0Qi_7LMeRzCHI36m6/edit?usp=sharing&ouid=104159543338942528075&rtpof=true&sd=true). This file must be filled out by two supervisors, including a small section that describes the work done as well as the performance of the student. For students that conduct the thesis at an external institute and supervision, the local supervisors are requested to fill this evaluation sheet and send it to Marco Hutter for final evaluation.
+
 ## Final Submission
 
 After you have revised your report based on the supervisors comments, please prepare a ZIP file with the following contents:
