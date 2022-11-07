@@ -124,3 +124,9 @@ After you have revised your report based on the supervisors comments, please pre
 - All files (CAD, MATLAB, code etc.) used or created during the project.
 
 Please provide a copy of the file to each supervisor and confirm that your supervisors have received it in case it was emailed or uploaded somewhere. There is no need to print and bind your report.
+
+## External thesis ##
+Students conducting a thesis abroad under formal supervision of RSL (agreed by Marco Hutter) are requested to follow the same instruction and they will be evaluated based on the same criteria. Specifically, they are requested to 
+* conduct an intermediate and final presentation at RSL, on-site or remote. The student has to schedule the presentation with RSL
+* request the external supervisors to fill out the evaluation form and submit it to Marco Hutter
+* hand in the final report and presentation for archiving to RSL
