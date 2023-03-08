@@ -49,7 +49,7 @@ This duration of presentation is strictly limited to 4 minutes (we will interrup
 
 Make sure with your supervisor that you fix the date early enough.
 
-1 day before the presentation, the student should send out a short description of their work to leggedrobotics@ethz.ch (subject: [RSL intermediate, "Thesis Title", "Student Name"]) with the exact time and location of the presentation along with names of supervisor(s) and committee member(s). This will allow all interested people to join. Furthermore, the student should separately send a copy of their presentation to the committee member(s) at least 24 hours before the time of the presentation.
+1 day before the presentation, the student should send out a short description of their work to leggedrobotics@ethz.ch (subject: [RSL intermediate, "Thesis Title", "Student Name"]) with the exact time and location of the presentation along with names of supervisor(s) and committee member(s). This will allow all interested people to join. Note, that you can only send to this mail address from your ETH mail address. Furthermore, the student should separately send a copy of their presentation to the committee member(s) at least 24 hours before the time of the presentation.
 
 ### Final presentation
 The _final presentation_ will take place at the end of the project. A test run is presented to and discussed with the supervisors 2–5 days before the public final presentation.
@@ -67,7 +67,7 @@ The presentation is evaluated based on the final public presentation.
 
 For the slides, we recommend to use the template as it is provided in this repository  in ``Presentation/``. Further information on the ETH Zurich templates is given [here](https://www.ethz.ch/services/en/service/communication/corporate-design/templates-for-creative-design/presentation.html).
 
-1 day before the presentation, the student should send out a short description of their work to leggedrobotics@ethz.ch (subject: [RSL Final, "Thesis Title", "Student Name"]) with the exact time and location of the presentation along with names of supervisor(s) and committee member(s). Furthermore, the student should separately send a copy of their presentation to the committee member(s) at least 24 hours before the time of the presentation.
+1 day before the presentation, the student should send out a short description of their work to leggedrobotics@ethz.ch (subject: [RSL Final, "Thesis Title", "Student Name"]) with the exact time and location of the presentation along with names of supervisor(s) and committee member(s). Note, that you can only send to this mail address from your ETH mail address. Furthermore, the student should separately send a copy of their presentation to the committee member(s) at least 24 hours before the time of the presentation.
 
 ## Report
 
