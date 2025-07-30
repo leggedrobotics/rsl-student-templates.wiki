@@ -119,7 +119,7 @@ The template for the evaluation can be found [here](https://docs.google.com/spre
 After you have revised your report based on the supervisors comments, please prepare a ZIP file with the following contents:
 
 - Final report as PDF and as LaTeX source code,
-- IP agreement and declaration of originality (first pages of report) with your signature (scan the signed document or insert the signature with Adobe Reader)
+- IP agreement, declaration of originality and declaration of use of generative AI (first pages of report) with your signature (scan the signed document or insert the signature with Adobe Reader)
 - Presentation as source file (e.g. PowerPoint) and as PDF,
 - All files (CAD, MATLAB, code etc.) used or created during the project.
 
