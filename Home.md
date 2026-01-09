@@ -40,7 +40,7 @@ During your BA, SA or MA project, you will have two presentations of different f
 
 **Presentations are scheduled in [this calendar](https://calendar.google.com/calendar/embed?src=leggedrobotics.com_snqm6ppcje4cu2hp7j8hiutb5s%40group.calendar.google.com&ctz=Europe/Zurich&mode=agenda).**
 
-**Online streaming of all presentations is performed through this link: [http://www.leggedrobotics.com/studentpresentation.html](http://www.leggedrobotics.com/studentpresentation.html).**
+**Online streaming of the presentations is performed through the link that is provided by the calendar invitation for the specific student presentation**
 
 ### Intermediate presentation
 An informal _intermediate presentation_ about your work will take place around mid-term. The goal of the presentation is to give a brief summary of the work done, to propose a plan for the continuation of the project, and to discuss about the main directions of the project.
