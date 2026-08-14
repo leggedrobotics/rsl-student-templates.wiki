@@ -2,7 +2,7 @@
 
 This repository is here to orient the students who conduct a project (Studies on Mechatronics, Bachelor-, Semester-, and Master Theses) at the Robotic Systems Lab (RSL) at ETH Zurich. It contains general information, guidelines, templates and helpful links.
 
-**You can download all files and templates as a ZIP-file [here](https://bitbucket.org/leggedrobotics/rsl-student-templates/get/master.zip).**
+**You can download all files and templates as a ZIP-file [here](https://github.com/leggedrobotics/rsl-student-templates/archive/refs/heads/master.zip).**
 
 This page contains the general information and overview of a student projects.
 
